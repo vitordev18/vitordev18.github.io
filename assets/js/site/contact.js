@@ -21,7 +21,7 @@ export function initContactForm() {
     email: (value) =>
       /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value.trim()) ? '' : 'form.error.email',
     mensagem: (value) =>
-      value.trim().length >= 10 ? '' : 'form.error.message',
+      value.trim().length >= 2 ? '' : 'form.error.message',
   };
 
   const setMessage = (el, key) => {

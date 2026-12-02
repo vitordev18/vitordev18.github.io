@@ -38,6 +38,7 @@ export default {
     'nav.contact': 'Contato',
 
     'role': 'Desenvolvedor Front-end',
+    'hero.headline': 'Vitor Ferreira, Desenvolvedor Front-end',
     'hero.available': 'Disponível para novas oportunidades',
     'hero.location': 'Brasil · Remoto',
     'hero.lead':
@@ -45,7 +46,7 @@ export default {
     'hero.cta.projects': 'Ver projetos',
     'hero.cta.cv': 'Baixar CV',
 
-    'about.title': 'Sobre',
+    'about.title': 'Perfil e trajetória',
     'about.p1':
       'Tenho {age} anos e sou <strong>Desenvolvedor Front-end</strong>. Meu trabalho é pegar um layout e transformar em interface que funciona: marcação semântica, <em>mobile-first</em> e atenção a performance e acessibilidade.',
     'about.p2':
@@ -61,11 +62,11 @@ export default {
     'about.stat.hours.value': '{n}h',
     'about.stat.hours': 'de cursos concluídos',
 
-    'stack.title': 'Stack',
+    'stack.title': 'Tecnologias e ferramentas',
     'stack.sub': 'Tecnologias que uso no dia a dia e em projetos pessoais.',
-    'stack.languages': 'Linguagens',
+    'stack.languages': 'Linguagens de programação',
     'stack.frameworks': 'Frameworks e ferramentas',
-    'stack.practices': 'Práticas',
+    'stack.practices': 'Práticas de engenharia',
     'stack.tag.responsive': 'Responsividade',
     'stack.tag.a11y': 'Acessibilidade',
     'stack.tag.rest': 'APIs REST',
@@ -75,16 +76,16 @@ export default {
     'nav.education': 'Formação',
     'meta.experience': '{n} empresas',
     'meta.education': '{n} formações',
-    'experience.title': 'Experiência',
+    'experience.title': 'Experiência profissional',
     'experience.sub': 'Onde trabalhei e o que fiz em cada lugar.',
     'experience.author': 'Autor',
-    'education.title': 'Formação',
+    'education.title': 'Formação acadêmica',
     'education.sub': 'Onde estudei e o que estou estudando agora.',
 
     'certs.title': 'Certificados',
     'certs.summary': '{n} cursos · {h} horas na Alura',
 
-    'projects.title': 'Projetos',
+    'projects.title': 'Projetos publicados',
     'projects.sub': 'Uma seleção do que construí, de exercício de curso a aplicação completa.',
     'projects.filter.all': 'Todos',
     'projects.badge': 'Destaque',
@@ -93,7 +94,7 @@ export default {
     'projects.link.live': 'Ver online',
     'projects.more': 'Ver todos os repositórios no GitHub',
 
-    'contact.title': 'Contato',
+    'contact.title': 'Canais de contato',
     'contact.sub': 'Estou aberto a oportunidades como Desenvolvedor Front-end.',
     'contact.call': 'Vamos <span>conversar?</span>',
     'contact.email': 'E-mail',
@@ -106,7 +107,7 @@ export default {
     'form.submit': 'Enviar mensagem',
     'form.error.name': 'Informe seu nome.',
     'form.error.email': 'Informe um e-mail válido.',
-    'form.error.message': 'Escreva ao menos 10 caracteres.',
+    'form.error.message': 'Escreva sua mensagem.',
     'form.status.invalid': 'Revise os campos destacados antes de enviar.',
     'form.status.sending': 'Enviando sua mensagem…',
     'form.status.sent': 'Mensagem enviada. Respondo assim que possível.',
@@ -157,6 +158,7 @@ export default {
     'nav.contact': 'Contact',
 
     'role': 'Front-end Developer',
+    'hero.headline': 'Vitor Ferreira, Front-end Developer',
     'hero.available': 'Available for new opportunities',
     'hero.location': 'Brazil · Remote',
     'hero.lead':
@@ -164,7 +166,7 @@ export default {
     'hero.cta.projects': 'View projects',
     'hero.cta.cv': 'Download CV',
 
-    'about.title': 'About',
+    'about.title': 'Profile and background',
     'about.p1':
       "I'm {age} and I work as a <strong>Front-end Developer</strong>. My job is taking a layout and turning it into an interface that works: semantic markup, <em>mobile-first</em>, and care for performance and accessibility.",
     'about.p2':
@@ -180,11 +182,11 @@ export default {
     'about.stat.hours.value': '{n}h',
     'about.stat.hours': 'of completed courses',
 
-    'stack.title': 'Stack',
+    'stack.title': 'Technologies and tools',
     'stack.sub': 'Technologies I use day to day and in personal projects.',
-    'stack.languages': 'Languages',
+    'stack.languages': 'Programming languages',
     'stack.frameworks': 'Frameworks & tools',
-    'stack.practices': 'Practices',
+    'stack.practices': 'Engineering practices',
     'stack.tag.responsive': 'Responsive design',
     'stack.tag.a11y': 'Accessibility',
     'stack.tag.rest': 'REST APIs',
@@ -194,16 +196,16 @@ export default {
     'nav.education': 'Education',
     'meta.experience': '{n} companies',
     'meta.education': '{n} programs',
-    'experience.title': 'Experience',
+    'experience.title': 'Work experience',
     'experience.sub': 'Where I have worked and what I did in each place.',
     'experience.author': 'Author',
-    'education.title': 'Education',
+    'education.title': 'Education and courses',
     'education.sub': 'Where I studied and what I am studying now.',
 
     'certs.title': 'Certificates',
     'certs.summary': '{n} courses · {h} hours on Alura',
 
-    'projects.title': 'Projects',
+    'projects.title': 'Published projects',
     'projects.sub': "A selection of what I've built, from course exercises to a complete application.",
     'projects.filter.all': 'All',
     'projects.badge': 'Featured',
@@ -212,7 +214,7 @@ export default {
     'projects.link.live': 'Live demo',
     'projects.more': 'See all repositories on GitHub',
 
-    'contact.title': 'Contact',
+    'contact.title': 'Contact channels',
     'contact.sub': "I'm open to Front-end Developer roles.",
     'contact.call': "Let's <span>talk.</span>",
     'contact.email': 'Email',
@@ -225,7 +227,7 @@ export default {
     'form.submit': 'Send message',
     'form.error.name': 'Please enter your name.',
     'form.error.email': 'Please enter a valid email.',
-    'form.error.message': 'Please write at least 10 characters.',
+    'form.error.message': 'Please write a message.',
     'form.status.invalid': 'Please review the highlighted fields before sending.',
     'form.status.sending': 'Sending your message…',
     'form.status.sent': "Message sent. I'll get back to you as soon as I can.",

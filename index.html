@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR" data-type="service" data-theme="dark" data-radius="soft" data-buttons="solid" data-motion="quiet">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="page-type" content="service">
+  <meta name="site-kind" content="other">
   <title data-i18n="meta.title">Vitor Rodrigues Ferreira</title>
 
   <meta name="description" data-i18n-attr="content:meta.description"
@@ -31,12 +33,13 @@
 
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/motion.css">
   <link rel="stylesheet" href="assets/css/style.css">
 
 
   <script>
     (function () {
-      document.documentElement.classList.add('js');
+      document.documentElement.classList.add('js', 'm-enter');
 
       var saved = null;
       var lang = null;
@@ -79,8 +82,6 @@
 </head>
 
 <body>
-  <a class="skip-link" href="#conteudo" data-i18n="a11y.skip">Pular para o conteúdo</a>
-
   <svg class="icon-sprite" aria-hidden="true" focusable="false">
     <defs>
       <symbol id="i-html5" viewBox="0 0 24 24"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></symbol>
@@ -104,6 +105,7 @@
 
   <header class="site-header" id="header">
     <div class="container header__inner">
+      <a class="skip-link" href="#conteudo" data-i18n="a11y.skip">Pular para o conteúdo</a>
       <a class="brand" href="#inicio" data-i18n-attr="aria-label:a11y.brand" aria-label="Início">
         <span class="brand__mark">VR</span>
         <span class="brand__text">Vitor Ferreira</span>
@@ -175,20 +177,18 @@
   </header>
 
   <main id="conteudo">
-    <section class="hero section" id="inicio">
-      <div class="container hero__inner">
+    <section class="hero section" id="inicio" data-enter>
+      <div class="container wrap hero__inner">
         <div class="hero__head">
           <p class="hero__status">
             <span class="hero__dot" aria-hidden="true"></span>
             <span data-i18n="hero.available">Disponível para novas oportunidades</span>
           </p>
 
-          <h1 class="hero__title">Vitor Rodrigues <span class="hero__title-last">Ferreira</span></h1>
+          <h1 class="hero__title" data-i18n="hero.headline">Vitor Ferreira, Desenvolvedor Front-end</h1>
         </div>
 
         <div class="hero__content">
-          <p class="hero__role" data-i18n="role">Desenvolvedor Front-end</p>
-
           <p class="hero__lead" data-i18n-html="hero.lead">
             Construo interfaces responsivas em <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong>, <strong>TypeScript</strong> e <strong>Angular</strong>. Acessibilidade e marcação semântica fazem parte do trabalho desde o começo.
           </p>
@@ -268,12 +268,12 @@
     </section>
 
     <section class="section" id="sobre">
-      <div class="container section__grid">
+      <div class="container wrap section__grid">
         <p class="section__meta" data-i18n="meta.about">21 anos · front-end</p>
 
         <div>
           <header class="section__head reveal">
-            <h2 class="section__title" data-i18n="about.title">Sobre</h2>
+            <h2 class="section__title" data-i18n="about.title">Perfil e trajetória</h2>
           </header>
 
           <div class="about">
@@ -315,44 +315,44 @@
     </section>
 
     <section class="section section--alt" id="stack">
-      <div class="container section__grid">
+      <div class="container wrap section__grid">
         <p class="section__meta" data-i18n="meta.stack" data-stat="stack">14 tecnologias</p>
 
         <div>
           <header class="section__head reveal">
-            <h2 class="section__title" data-i18n="stack.title">Stack</h2>
+            <h2 class="section__title" data-i18n="stack.title">Tecnologias e ferramentas</h2>
             <p class="section__sub" data-i18n="stack.sub">Tecnologias que uso no dia a dia e em projetos pessoais.</p>
           </header>
 
           <div class="stack-grid">
             <article class="stack-card reveal">
-              <h3 class="stack-card__title" data-i18n="stack.languages">Linguagens</h3>
+              <h3 class="stack-card__title" data-i18n="stack.languages">Linguagens de programação</h3>
               <ul class="tags">
-                <li class="tag"><svg class="tag__icon" aria-hidden="true"><use href="#i-html5"/></svg>HTML5</li>
-                <li class="tag"><svg class="tag__icon" aria-hidden="true"><use href="#i-css"/></svg>CSS3</li>
-                <li class="tag"><svg class="tag__icon" aria-hidden="true"><use href="#i-javascript"/></svg>JavaScript</li>
-                <li class="tag"><svg class="tag__icon" aria-hidden="true"><use href="#i-typescript"/></svg>TypeScript</li>
-                <li class="tag"><svg class="tag__icon" aria-hidden="true"><use href="#i-php"/></svg>PHP 8</li>
-                <li class="tag"><svg class="tag__icon" aria-hidden="true"><use href="#i-java"/></svg>Java</li>
+                <li class="tag"><img class="tag__icon" src="assets/icons/html-5.svg" alt="" width="18" height="18">HTML5</li>
+                <li class="tag"><svg class="tag__icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#1572B6" d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0z"/><path fill="#33A9DC" d="M12 1.85v20.32l7.01-1.995L20.62 1.85H12z"/><path fill="#fff" d="M12 10.67H8.06l-.24-2.67H12V5.38H5.06l.06.72.68 7.62H12v-3.05zm0 6.84-.01.003-2.96-.8-.19-2.12H6.24l.37 4.18 5.38 1.49.01-.003V17.51z"/><path fill="#EBEBEB" d="M11.99 10.67v3.05h3.68l-.35 3.88-3.33.9v3.01l5.39-1.49.04-.44.62-6.95.07-.72H11.99zm0-5.29v2.62h6.47l.05-.6.12-1.3.06-.72H11.99z"/></svg>CSS3</li>
+                <li class="tag"><img class="tag__icon" src="assets/icons/javascript.svg" alt="" width="18" height="18">JavaScript</li>
+                <li class="tag"><img class="tag__icon" src="assets/icons/typescript.svg" alt="" width="18" height="18">TypeScript</li>
+                <li class="tag"><img class="tag__icon" src="assets/icons/php.svg" alt="" width="18" height="18">PHP 8</li>
+                <li class="tag"><img class="tag__icon" src="assets/icons/java.svg" alt="" width="18" height="18">Java</li>
               </ul>
             </article>
 
             <article class="stack-card reveal">
               <h3 class="stack-card__title" data-i18n="stack.frameworks">Frameworks e ferramentas</h3>
               <ul class="tags">
-                <li class="tag"><svg class="tag__icon" aria-hidden="true"><use href="#i-angular"/></svg>Angular</li>
-                <li class="tag"><svg class="tag__icon" aria-hidden="true"><use href="#i-laravel"/></svg>Laravel</li>
-                <li class="tag"><svg class="tag__icon" aria-hidden="true"><use href="#i-postgresql"/></svg>PostgreSQL</li>
-                <li class="tag"><svg class="tag__icon" aria-hidden="true"><use href="#i-git"/></svg>Git</li>
-                <li class="tag"><svg class="tag__icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</li>
-                <li class="tag"><svg class="tag__icon" aria-hidden="true"><use href="#i-vscode"/></svg>VS Code</li>
-                <li class="tag"><svg class="tag__icon" aria-hidden="true"><use href="#i-figma"/></svg>Figma</li>
-                <li class="tag"><svg class="tag__icon" aria-hidden="true"><use href="#i-vercel"/></svg>Vercel</li>
+                <li class="tag"><img class="tag__icon" src="assets/icons/angular.svg" alt="" width="18" height="18">Angular</li>
+                <li class="tag"><img class="tag__icon" src="assets/icons/laravel.svg" alt="" width="18" height="18">Laravel</li>
+                <li class="tag"><img class="tag__icon" src="assets/icons/postgres.svg" alt="" width="18" height="18">PostgreSQL</li>
+                <li class="tag"><img class="tag__icon" src="assets/icons/git.svg" alt="" width="18" height="18">Git</li>
+                <li class="tag"><img class="tag__icon" src="assets/icons/github.svg" alt="" width="18" height="18">GitHub</li>
+                <li class="tag"><img class="tag__icon" src="assets/icons/vscode.svg" alt="" width="18" height="18">VS Code</li>
+                <li class="tag"><img class="tag__icon" src="assets/icons/figma.svg" alt="" width="18" height="18">Figma</li>
+                <li class="tag"><img class="tag__icon" src="assets/icons/vercel.svg" alt="" width="18" height="18">Vercel</li>
               </ul>
             </article>
 
             <article class="stack-card reveal">
-              <h3 class="stack-card__title" data-i18n="stack.practices">Práticas</h3>
+              <h3 class="stack-card__title" data-i18n="stack.practices">Práticas de engenharia</h3>
               <ul class="tags">
                 <li class="tag" data-i18n="stack.tag.responsive">Responsividade</li>
                 <li class="tag" data-i18n="stack.tag.a11y">Acessibilidade</li>
@@ -366,13 +366,13 @@
     </section>
 
     <section class="section" id="experiencia">
-      <div class="container section__grid">
+      <div class="container wrap section__grid">
         <p class="section__meta" data-i18n="meta.experience"
           data-stat="companies">3 empresas</p>
 
         <div>
           <header class="section__head reveal">
-            <h2 class="section__title" data-i18n="experience.title">Experiência</h2>
+            <h2 class="section__title" data-i18n="experience.title">Experiência profissional</h2>
             <p class="section__sub" data-i18n="experience.sub">Onde trabalhei e o que fiz em cada lugar.</p>
           </header>
 
@@ -386,13 +386,13 @@
     </section>
 
     <section class="section section--alt" id="formacao">
-      <div class="container section__grid">
+      <div class="container wrap section__grid">
         <p class="section__meta" data-i18n="meta.education"
           data-stat="education">3 formações</p>
 
         <div>
           <header class="section__head reveal">
-            <h2 class="section__title" data-i18n="education.title">Formação</h2>
+            <h2 class="section__title" data-i18n="education.title">Formação acadêmica</h2>
             <p class="section__sub" data-i18n="education.sub">Onde estudei e o que estou estudando agora.</p>
           </header>
 
@@ -421,13 +421,13 @@
       </div>
     </section>
 
-    <section class="section" id="projetos">
-      <div class="container section__grid">
+    <section class="section" id="projetos" style="--h: 2">
+      <div class="container wrap section__grid">
         <p class="section__meta" data-i18n="meta.projects" data-stat="projects">9 repositórios</p>
 
         <div>
           <header class="section__head reveal">
-            <h2 class="section__title" data-i18n="projects.title">Projetos</h2>
+            <h2 class="section__title" data-i18n="projects.title">Projetos publicados</h2>
             <p class="section__sub" data-i18n="projects.sub">Uma seleção do que construí, de exercício de curso a aplicação completa.</p>
           </header>
 
@@ -451,12 +451,12 @@
     </section>
 
     <section class="section section--alt" id="contato">
-      <div class="container section__grid">
+      <div class="container wrap section__grid">
         <p class="section__meta" data-i18n="meta.contact" data-stat="contact">4 canais diretos</p>
 
         <div>
           <header class="section__head reveal">
-            <h2 class="section__title" data-i18n="contact.title">Contato</h2>
+            <h2 class="section__title" data-i18n="contact.title">Canais de contato</h2>
             <p class="section__sub" data-i18n="contact.sub">Estou aberto a oportunidades como Desenvolvedor Front-end.</p>
           </header>
 
@@ -525,7 +525,7 @@
 
               <div class="field">
                 <label class="field__label" for="mensagem" data-i18n="form.message">Mensagem</label>
-                <textarea class="field__input" id="mensagem" name="mensagem" rows="5" required
+                <textarea class="field__input" id="mensagem" name="mensagem" rows="4" required
                   data-i18n-attr="placeholder:form.message.placeholder"
                   placeholder="Conte um pouco sobre a oportunidade ou o projeto."></textarea>
                 <span class="field__error" data-error-for="mensagem"></span>
@@ -548,8 +548,8 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer__inner">
+  <footer class="site-footer closing">
+    <div class="container wrap footer__inner">
       <p class="footer__copy">© <span id="year">2026</span> Vitor Rodrigues Ferreira</p>
 
       <ul class="footer__links" data-i18n-attr="aria-label:a11y.social" aria-label="Redes sociais">
