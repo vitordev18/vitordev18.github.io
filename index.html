@@ -40,6 +40,9 @@
   <script>
     (function () {
       document.documentElement.classList.add('js', 'm-enter');
+      setTimeout(function () {
+        document.documentElement.classList.add('m-enter-done');
+      }, 700);
 
       var saved = null;
       var lang = null;
@@ -566,6 +569,7 @@
     </div>
   </footer>
 
+  <script type="module" src="assets/js/site/motion.js"></script>
   <script type="module" src="assets/js/site/main.js"></script>
 </body>
 
