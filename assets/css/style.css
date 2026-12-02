@@ -6,7 +6,7 @@
   --fs-hero: clamp(2.5rem, 4.8vw, 4.25rem);
   --fs-h2: clamp(1.75rem, 2.4vw, 2.25rem);
   --fs-lead: clamp(1rem, 1.6vw, 1.1875rem);
-  --fs-body: 0.9375rem;
+  --fs-body: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
   --fs-sm: 0.8125rem;
   --fs-xs: 0.75rem;
   --fs-note: 0.6875rem;
@@ -21,7 +21,7 @@
   --sp-section: clamp(3rem, 6vw, 4.5rem);
 
   --container: 1280px;
-  --container-pad: clamp(1.5rem, 5vw, 5rem);
+  --container-pad: clamp(1rem, 5vw, 5rem);
   --rail: clamp(120px, 13vw, 190px);
 
   --radius-sm: 4px;
@@ -31,6 +31,8 @@
   --dur: 0.24s;
 
   --header-h: 64px;
+  --z-header: 20;
+  --z-skip: 30;
   --action: var(--primary);
   --ink: var(--text);
 }
@@ -190,7 +192,7 @@ button {
   position: absolute;
   top: var(--sp-3);
   left: var(--container-pad);
-  z-index: 200;
+  z-index: var(--z-skip);
   padding: 0.6rem 1rem;
   border-radius: var(--radius-sm);
   background-color: var(--primary);
@@ -229,9 +231,8 @@ button {
 }
 
 @media (min-width: 640px) {
-  .hero,
-  .section {
-    height: calc(var(--h, 1) * 100svh);
+  .hero {
+    min-height: 100svh;
   }
 }
 
@@ -298,12 +299,15 @@ button {
     color var(--dur) var(--ease), transform var(--dur) var(--ease);
 }
 
-.btn:hover {
-  transform: translateY(-2px);
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover {
+    transform: translateY(-2px);
+  }
 }
 
 .btn:active {
-  transform: translateY(0);
+  transform: scale(0.98);
+  transition-duration: 90ms;
 }
 
 .btn[disabled] {
@@ -369,19 +373,25 @@ button {
 .icon-btn {
   display: grid;
   place-items: center;
-  width: 36px;
-  height: 36px;
+  min-width: 44px;
+  min-height: 44px;
   border-radius: var(--radius);
   border: 1px solid var(--border);
   color: var(--text-muted);
   transition: color var(--dur) var(--ease), border-color var(--dur) var(--ease),
-    background-color var(--dur) var(--ease);
+    background-color var(--dur) var(--ease), transform 90ms var(--ease);
 }
 
-.icon-btn:hover {
-  color: var(--text);
-  border-color: var(--border-strong);
-  background-color: var(--surface);
+@media (hover: hover) and (pointer: fine) {
+  .icon-btn:hover {
+    color: var(--text);
+    border-color: var(--border-strong);
+    background-color: var(--surface);
+  }
+}
+
+.icon-btn:active {
+  transform: scale(0.96);
 }
 
 [data-theme='dark'] .icon--sun,
@@ -448,7 +458,7 @@ button {
   background-color: var(--surface);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius);
-  font-size: var(--fs-body);
+  font-size: max(1rem, var(--fs-body));
   resize: vertical;
   transition: border-color var(--dur) var(--ease), background-color var(--dur) var(--ease);
 }
@@ -504,7 +514,7 @@ button {
 .site-header {
   position: fixed;
   inset: 0 0 auto 0;
-  z-index: 100;
+  z-index: var(--z-header);
   height: var(--header-h);
   background-color: var(--bg);
   border-bottom: 1px solid var(--border);
@@ -675,6 +685,7 @@ button {
   align-items: center;
   gap: var(--sp-3);
   width: 100%;
+  min-height: 44px;
   padding: 0.5rem 0.6rem;
   border-radius: var(--radius-sm);
   font-size: var(--fs-sm);
@@ -771,22 +782,31 @@ button {
 }
 
 .hero__dot {
+  position: relative;
   width: 8px;
   height: 8px;
   border-radius: 50%;
   background-color: var(--accent);
-  animation: pulse 2s ease-out infinite;
 }
 
-@keyframes pulse {
+.hero__dot::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  opacity: 0.4;
+  animation: pulse-ring 2s var(--ease) infinite;
+}
+
+@keyframes pulse-ring {
   0% {
-    box-shadow: 0 0 0 0 var(--accent-soft);
-  }
-  70% {
-    box-shadow: 0 0 0 8px transparent;
+    transform: scale(0.6);
+    opacity: 0.5;
   }
   100% {
-    box-shadow: 0 0 0 0 transparent;
+    transform: scale(1.8);
+    opacity: 0;
   }
 }
 
@@ -851,10 +871,17 @@ button {
     transform var(--dur) var(--ease);
 }
 
-.social__link:hover {
-  color: var(--text);
-  border-color: var(--border-strong);
-  transform: translateY(-2px);
+@media (hover: hover) and (pointer: fine) {
+  .social__link:hover {
+    color: var(--text);
+    border-color: var(--border-strong);
+    transform: translateY(-2px);
+  }
+}
+
+.social__link:active {
+  transform: scale(0.96);
+  transition-duration: 90ms;
 }
 
 /* Ficha técnica em forma de janela de terminal. */
@@ -972,13 +999,33 @@ button {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: var(--sp-4);
-  min-height: 11rem;
-  padding: var(--sp-5);
+  gap: var(--sp-3);
+  min-height: 8.5rem;
+  padding: var(--sp-4);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   background-color: var(--surface);
   transition: transform var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+
+@media (max-width: 359px) {
+  .bento {
+    grid-template-columns: 1fr;
+  }
+
+  .tile {
+    min-height: auto;
+    flex-direction: row;
+    align-items: baseline;
+  }
+}
+
+@media (min-width: 640px) {
+  .tile {
+    gap: var(--sp-4);
+    min-height: 11rem;
+    padding: var(--sp-5);
+  }
 }
 
 .tile__value {
@@ -1010,10 +1057,12 @@ button {
   transition: transform var(--dur) var(--ease), border-color var(--dur) var(--ease);
 }
 
-.stack-card:hover,
-.tile:hover {
-  transform: translateY(-2px);
-  border-color: var(--border-strong);
+@media (hover: hover) and (pointer: fine) {
+  .stack-card:hover,
+  .tile:hover {
+    transform: translateY(-2px);
+    border-color: var(--border-strong);
+  }
 }
 
 .stack-card__title {
@@ -1178,8 +1227,9 @@ button {
 .cert-group__head {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   gap: var(--sp-1, 0.25rem) var(--sp-4);
+  min-height: 48px;
   padding: var(--sp-3) var(--sp-4);
   cursor: pointer;
   list-style: none;
@@ -1220,7 +1270,10 @@ button {
 }
 
 .cert {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: 0.35rem;
   font-size: var(--fs-sm);
   line-height: 1.45;
   color: var(--text-muted);
@@ -1260,19 +1313,28 @@ button {
 }
 
 .filter {
-  padding: 0.5rem 0.875rem;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
   border: 1px solid var(--border);
   border-radius: 999px;
   font-family: var(--font-mono);
   font-size: var(--fs-xs);
   color: var(--text-muted);
   transition: color var(--dur) var(--ease), border-color var(--dur) var(--ease),
-    background-color var(--dur) var(--ease);
+    background-color var(--dur) var(--ease), transform 90ms var(--ease);
 }
 
-.filter:hover {
-  color: var(--text);
-  border-color: var(--border-strong);
+@media (hover: hover) and (pointer: fine) {
+  .filter:hover {
+    color: var(--text);
+    border-color: var(--border-strong);
+  }
+}
+
+.filter:active {
+  transform: scale(0.97);
 }
 
 .filter.is-active {
@@ -1355,13 +1417,15 @@ button {
   transition: transform var(--dur) var(--ease), border-color var(--dur) var(--ease);
 }
 
-.project--featured:hover {
-  transform: translateY(-2px);
-  border-color: var(--border-strong);
-}
+@media (hover: hover) and (pointer: fine) {
+  .project--featured:hover {
+    transform: translateY(-2px);
+    border-color: var(--border-strong);
+  }
 
-.project--featured:hover .project__art span {
-  transform: scale(1.03);
+  .project--featured:hover .project__art span {
+    transform: scale(1.03);
+  }
 }
 
 .project__art {
@@ -1454,6 +1518,10 @@ button {
   margin-top: var(--sp-6);
 }
 
+.projects__more .link {
+  min-height: 44px;
+}
+
 .contact {
   display: grid;
   gap: var(--sp-7);
@@ -1488,13 +1556,24 @@ button {
   display: flex;
   align-items: center;
   gap: var(--sp-4);
+  min-height: 52px;
   padding-block: var(--sp-4);
   border-bottom: 1px solid var(--border);
-  transition: padding-left var(--dur) var(--ease), color var(--dur) var(--ease);
+  transition: transform var(--dur) var(--ease), color var(--dur) var(--ease);
 }
 
-.contact__item:hover {
-  padding-left: var(--sp-3);
+@media (hover: hover) and (pointer: fine) {
+  .contact__item:hover {
+    transform: translateX(var(--sp-2));
+  }
+
+  .contact__item:hover .icon {
+    color: var(--text);
+  }
+}
+
+.contact__item:active {
+  transform: scale(0.985);
 }
 
 .contact__item .icon {
@@ -1502,10 +1581,6 @@ button {
   height: 18px;
   color: var(--text-muted);
   transition: color var(--dur) var(--ease);
-}
-
-.contact__item:hover .icon {
-  color: var(--text);
 }
 
 .contact__item span {
@@ -1573,14 +1648,22 @@ button {
   .brand__text {
     display: none;
   }
+
+  .hero__actions {
+    flex-direction: column;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+    min-height: 48px;
+  }
 }
 
 @media (max-width: 900px) {
-  /* Sheet de tela cheia abaixo do header; o resto da página fica inert enquanto aberto.
-     O backdrop-filter do header vira o bloco de referência do fixed, por isso top: 100%. */
+  /* Sheet de tela cheia abaixo do header; o resto da página fica inert enquanto aberto. */
   .nav {
     position: fixed;
-    top: 100%;
+    top: var(--header-h);
     left: 0;
     right: 0;
     height: calc(100vh - var(--header-h));
@@ -1592,13 +1675,15 @@ button {
     opacity: 0;
     visibility: hidden;
     transition: transform var(--dur) var(--ease), opacity var(--dur) var(--ease),
-      visibility var(--dur);
+      visibility 0s linear var(--dur);
   }
 
   .nav.is-open {
     transform: translateY(0);
     opacity: 1;
     visibility: visible;
+    transition: transform var(--dur) var(--ease), opacity var(--dur) var(--ease),
+      visibility 0s linear 0s;
   }
 
   .nav__list {
@@ -1662,7 +1747,6 @@ button {
 
   .hero__lead {
     margin-top: var(--sp-2);
-    font-size: 0.9375rem;
   }
 
   .hero__actions,
@@ -1801,8 +1885,8 @@ button {
 
 .js .reveal {
   opacity: 0;
-  transform: translateY(14px);
-  transition: opacity 0.55s var(--ease), transform 0.55s var(--ease);
+  transform: translateY(10px);
+  transition: opacity 0.35s var(--ease), transform 0.35s var(--ease);
 }
 
 .reveal.is-visible {

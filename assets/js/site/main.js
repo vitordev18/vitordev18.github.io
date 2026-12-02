@@ -273,7 +273,8 @@ import { initContactForm } from './contact.js';
           if (!entry.isIntersecting) return;
 
           const siblings = Array.from(entry.target.parentElement.children);
-          const delay = Math.min(siblings.indexOf(entry.target), 4) * 80;
+          const step = window.innerWidth < 768 ? 45 : 80;
+          const delay = Math.min(siblings.indexOf(entry.target), 4) * step;
 
           setTimeout(() => entry.target.classList.add('is-visible'), delay);
           obs.unobserve(entry.target);
