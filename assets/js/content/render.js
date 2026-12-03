@@ -17,7 +17,7 @@
 ============================================================ */
 
 import { normalize, shortHash } from './model.js';
-import { t, pick, onChange } from '../lang/lang.js';
+import { t, pick, onChange } from '../lang/lang.js?v=20261202';
 import { make, icon } from '../lib/dom.js';
 
 export const { ready } = (function () {

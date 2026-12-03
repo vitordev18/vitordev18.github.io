@@ -8,9 +8,9 @@
 
 // render.js vem antes do lang.js de propósito: ele precisa se inscrever
 // em onChange antes deste arquivo (ver restoreDynamicContent).
-import { ready } from '../content/render.js';
+import { ready } from '../content/render.js?v=20261202';
 import { stats } from '../content/model.js';
-import { t, setLang as changeLang, onChange, getLang, LANGUAGES } from '../lang/lang.js';
+import { t, setLang as changeLang, onChange, getLang, LANGUAGES } from '../lang/lang.js?v=20261202';
 import { $, $$, storage } from '../lib/dom.js';
 import { initContactForm } from './contact.js';
 

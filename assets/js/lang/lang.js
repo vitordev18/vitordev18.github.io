@@ -7,7 +7,7 @@
    onChange(fn)    fn(lang) roda a cada setLang, na ordem de inscrição
 ============================================================ */
 
-import DICTIONARY from './dictionary.js';
+import DICTIONARY from './dictionary.js?v=20261202';
 
 export const DEFAULT_LANG = 'pt';
 
