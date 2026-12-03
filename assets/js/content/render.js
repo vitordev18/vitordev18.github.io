@@ -207,6 +207,13 @@ export const { ready } = (function () {
       ],
     });
 
+    let siteLink = null;
+    if (item.url) {
+      siteLink = externalLink(item.url, 'link commit__link');
+      siteLink.appendChild(make('span', { text: t('experience.site') }));
+      siteLink.appendChild(icon(ICON_EXTERNAL));
+    }
+
     return make('li', {
       className: 'commit reveal',
       children: [
@@ -220,6 +227,7 @@ export const { ready } = (function () {
           ],
         }),
         make('p', { className: 'commit__desc', text: pick(item.desc) }),
+        siteLink,
       ],
     });
   }

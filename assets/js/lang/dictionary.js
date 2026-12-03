@@ -53,6 +53,11 @@ export default {
       'Trabalho na <strong>Moni Software</strong> como Desenvolvedor Front-end Júnior. Lá desenvolvo e mantenho interfaces web com TypeScript e Angular.',
     'about.p3':
       'Também mexi com PHP, Laravel e PostgreSQL em projetos acadêmicos <em>full-stack</em>. Isso ajuda na hora de conversar com o back-end e entender o resto do produto.',
+    'about.venture.eyebrow': 'Sócio & Cofundador · desde 2026',
+    'about.venture.title': 'Boreal Sistemas',
+    'about.venture.desc':
+      'Sócio na <strong>Boreal Sistemas</strong> — empresa especializada em desenvolvimento de sistemas sob medida e no ecossistema <strong>Boreal Hub</strong>, com soluções web de alta precisão para gestão, relacionamento com clientes e operação de negócios.',
+    'about.venture.link': 'Conhecer a Boreal Sistemas',
     'about.stat.years.value': '{years}+',
     'about.stat.age.value': '{age}',
     'about.stat.age': 'anos de idade',
@@ -79,6 +84,7 @@ export default {
     'experience.title': 'Experiência profissional',
     'experience.sub': 'Onde trabalhei e o que fiz em cada lugar.',
     'experience.author': 'Autor',
+    'experience.site': 'Visitar site',
     'education.title': 'Formação acadêmica',
     'education.sub': 'Onde estudei e o que estou estudando agora.',
 
@@ -173,6 +179,11 @@ export default {
       'I work at <strong>Moni Software</strong> as a Junior Front-end Developer. There I build and maintain web interfaces with TypeScript and Angular.',
     'about.p3':
       "I've also worked with PHP, Laravel and PostgreSQL on academic <em>full-stack</em> projects. It helps when I need to talk to the back-end and understand the rest of the product.",
+    'about.venture.eyebrow': 'Partner & Co-founder · since 2026',
+    'about.venture.title': 'Boreal Sistemas',
+    'about.venture.desc':
+      'Partner at <strong>Boreal Sistemas</strong> — a company specializing in custom software development and the <strong>Boreal Hub</strong> ecosystem, delivering high-precision web solutions for business management, customer relationships, and operations.',
+    'about.venture.link': 'Visit Boreal Sistemas',
     'about.stat.years.value': '{years}+',
     'about.stat.age.value': '{age}',
     'about.stat.age': 'years old',
@@ -199,6 +210,7 @@ export default {
     'experience.title': 'Work experience',
     'experience.sub': 'Where I have worked and what I did in each place.',
     'experience.author': 'Author',
+    'experience.site': 'Visit website',
     'education.title': 'Education and courses',
     'education.sub': 'Where I studied and what I am studying now.',
 

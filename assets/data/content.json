@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-08-21",
+  "updatedAt": "2026-12-02",
   "categories": [
     {
       "id": "frontend",
@@ -42,14 +42,15 @@
       "featured": true,
       "badge": "featured",
       "desc": {
-        "pt": "E-commerce de fotos polaroid feito em equipe para a Semana do Colégio, em 2025. Tem autenticação com senha criptografada, recuperação por e-mail com token de uso único e prazo de expiração, carrinho que valida estoque e checkout gravado em banco.",
-        "en": "Polaroid photo e-commerce built as a team for the school fair (Semana do Colégio) in 2025. It has authentication with encrypted passwords, email recovery with single-use expiring tokens, a cart that checks stock and a checkout saved to the database."
+        "pt": "E-commerce acadêmico completo para venda de fotos polaroid, feito em equipe em 2025. Inclui catálogo de produtos, autenticação com senha criptografada, recuperação por e-mail com token único e expiração, carrinho que valida estoque, checkout gravado em banco e área administrativa.",
+        "en": "Complete academic e-commerce for selling polaroid photos, built as a team in 2025. Features a product catalog, encrypted password authentication, email recovery with single-use expiring tokens, stock-validated cart, database-backed checkout, and an admin area."
       },
       "tags": [
         "PHP 8",
         "PostgreSQL",
-        "JavaScript",
+        "HTML",
         "CSS",
+        "JavaScript",
         "PHPMailer"
       ],
       "links": [
@@ -69,13 +70,15 @@
       "featured": false,
       "badge": "wip",
       "desc": {
-        "pt": "Trabalho de Conclusão de Curso, em desenvolvimento ao longo de 2026. Aplicativo mobile em Flutter, feito em equipe, para apoiar a atividade de fiscalização de madeireiras da Polícia Ambiental.",
-        "en": "Final capstone project, in development through 2026. A Flutter mobile app built as a team to support the Environmental Police in their inspection work at timber companies."
+        "pt": "Trabalho de Conclusão de Curso (TCC) em equipe: aplicativo mobile em Flutter para apoiar a Polícia Ambiental na fiscalização de madeireiras em campo. Permite registrar vistorias, preencher checklists de conformidade, anexar fotos, capturar localização e consultar histórico.",
+        "en": "Team capstone project (TCC): a Flutter mobile app supporting the Environmental Police in field inspections of timber companies. Enables logging inspections, filling compliance checklists, attaching photo evidence, capturing location, and browsing history."
       },
       "tags": [
         "Dart",
         "Flutter",
-        "Mobile"
+        "Riverpod",
+        "GoRouter",
+        "Isar"
       ],
       "links": [
         {
@@ -94,11 +97,12 @@
       "featured": false,
       "badge": null,
       "desc": {
-        "pt": "Ferramenta de linha de comando que sorteia um Amigo Oração e avisa cada participante por e-mail, de forma individual e sigilosa. O sorteio é conferido antes de qualquer envio e, se o processo for interrompido no meio, dá para retomar sem duplicar mensagem nem mudar o resultado. Node.js puro, sem dependências.",
-        "en": "Command-line tool that runs an Amigo Oração draw (same format as Secret Santa) and notifies each participant by email, individually and confidentially. The draw is verified before anything goes out and, if the process is interrupted midway, it can be resumed without duplicating messages or changing the result. Plain Node.js, no dependencies."
+        "pt": "CLI em Node.js puro (sem dependências obrigatórias) para sortear Amigo Oração e enviar e-mails individuais e sigilosos. O sorteio usa aleatoriedade criptográfica com verificação matemática, validação de lista e MX, pré-visualização em HTML e envio SMTP idempotente e retomável.",
+        "en": "Zero-dependency Node.js CLI for running an Amigo Oração draw (Secret Santa format) and sending confidential individual emails. Uses cryptographic randomness with mathematical verification, list/MX validation, HTML preview, and idempotent, resumable SMTP delivery."
       },
       "tags": [
         "Node.js",
+        "JavaScript",
         "CLI",
         "SMTP",
         "Zero-deps"
@@ -120,13 +124,14 @@
       "featured": false,
       "badge": "wip",
       "desc": {
-        "pt": "Aplicativo para técnicos de campo acompanharem seus chamados: ver o que está atribuído, atualizar o status de cada atendimento, registrar o que foi feito no local e anexar fotos da visita. Projeto acadêmico da disciplina de Desenvolvimento Mobile.",
-        "en": "App for field support technicians to manage their service calls: see what is assigned to them, update the status of each job, register what was done on site and attach photos from the visit. Academic project for the Mobile Development course."
+        "pt": "Aplicativo mobile acadêmico para técnicos de campo acompanharem chamados e ordens de serviço: visualizar atendimentos atribuídos, atualizar status, registrar o que foi feito no local com localização e anexar fotos da visita.",
+        "en": "Academic mobile app for field support technicians to manage service calls: view assigned work orders, update status, log on-site notes with location, and attach visit photos."
       },
       "tags": [
         "React Native",
         "Expo",
-        "TypeScript"
+        "TypeScript",
+        "Firebase"
       ],
       "links": [
         {
@@ -143,14 +148,15 @@
       },
       "category": "mobile",
       "featured": false,
-      "badge": null,
+      "badge": "wip",
       "desc": {
-        "pt": "Aplicativo para gerenciar o acervo de uma biblioteca: cadastrar livros, editar dados, remover do catálogo e buscar títulos. Projeto acadêmico focado em CRUD e navegação com React Native.",
-        "en": "App for managing a library book collection: register new books, edit details, remove them from the catalog and search titles. Academic project focused on CRUD and navigation with React Native."
+        "pt": "Aplicativo mobile acadêmico para gerenciar o acervo de uma biblioteca: navegar pelo catálogo, cadastrar livros, editar dados, remover do catálogo e buscar ou filtrar títulos.",
+        "en": "Academic mobile app for managing a library collection: browse the catalog, register new books, edit details, remove entries, and search or filter titles."
       },
       "tags": [
         "React Native",
         "Expo",
+        "Expo Router",
         "TypeScript"
       ],
       "links": [
@@ -170,14 +176,15 @@
       "featured": false,
       "badge": null,
       "desc": {
-        "pt": "CRUD completo em Laravel para praticar o framework de ponta a ponta: rotas, controllers, Eloquent ORM, migrations e as views em Blade.",
-        "en": "A complete CRUD in Laravel to practice the framework end to end: routes, controllers, Eloquent ORM, migrations and Blade views."
+        "pt": "Aplicação web em PHP com Laravel implementando autenticação e CRUD completo de cursos e alunos: rotas protegidas, controllers, Eloquent ORM, migrations e views em Blade com Vite.",
+        "en": "PHP web application built with Laravel implementing authentication and full CRUD for courses and students: protected routes, controllers, Eloquent ORM, migrations, and Blade views with Vite."
       },
       "tags": [
-        "PHP",
+        "PHP 8",
         "Laravel",
         "MySQL",
-        "Eloquent"
+        "Eloquent",
+        "Blade"
       ],
       "links": [
         {
@@ -196,14 +203,15 @@
       "featured": false,
       "badge": null,
       "desc": {
-        "pt": "Agenda de contatos em Node.js do curso de JavaScript e TypeScript da Udemy. Cadastro e login com senha criptografada, sessão, validação no servidor, Mongoose para o banco e bundle com webpack.",
-        "en": "Contact manager in Node.js from the Udemy JavaScript and TypeScript course. Sign-up and login with hashed passwords, sessions, server-side validation, Mongoose for the database and a webpack bundle."
+        "pt": "Agenda de contatos full-stack em Node.js do curso de JavaScript e TypeScript da Udemy. Cadastro e login com senha criptografada, sessões, rate limiting, Helmet, validação no servidor, Mongoose, EJS, Webpack e testes automatizados.",
+        "en": "Full-stack contact manager in Node.js from the Udemy JavaScript and TypeScript course. Sign-up and login with hashed passwords, sessions, rate limiting, Helmet, server-side validation, Mongoose, EJS, Webpack, and automated tests."
       },
       "tags": [
         "Node.js",
         "Express",
         "MongoDB",
         "EJS",
+        "Bootstrap",
         "Webpack"
       ],
       "links": [
@@ -223,8 +231,8 @@
       "featured": false,
       "badge": null,
       "desc": {
-        "pt": "O site que você está lendo. HTML, CSS e JavaScript puro, sem build e sem dependências: bilíngue, tema claro e escuro, conteúdo vindo de um JSON editável e formulário de contato que envia sem sair da página.",
-        "en": "The site you are reading. Plain HTML, CSS and JavaScript, no build step and no dependencies: bilingual, light and dark themes, content coming from an editable JSON file and a contact form that submits without leaving the page."
+        "pt": "O site que você está lendo. HTML, CSS e JavaScript puro, sem build e sem dependências externas: bilíngue (PT/EN), tema claro e escuro, conteúdo vindo de JSON editável, formulário de contato sem redirecionamento e testes com node --test.",
+        "en": "The site you are reading. Plain HTML, CSS and JavaScript, no build step and no external dependencies: bilingual (PT/EN), light and dark themes, content driven by an editable JSON file, inline contact form, and node --test suite."
       },
       "tags": [
         "HTML",
@@ -243,35 +251,29 @@
           "url": "https://github.com/vitordev18/vitordev18.github.io"
         }
       ]
-    },
-    {
-      "id": "cursos-alura",
-      "title": {
-        "pt": "Cursos Alura",
-        "en": "Cursos Alura"
-      },
-      "category": "frontend",
-      "featured": false,
-      "badge": null,
-      "desc": {
-        "pt": "Repositório com os projetos das formações da Alura: HTML e CSS, JavaScript, lógica de programação e acessibilidade em tecnologias web.",
-        "en": "Repository with the projects from the Alura learning paths: HTML and CSS, JavaScript, programming logic and accessibility in web technologies."
-      },
-      "tags": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "A11y"
-      ],
-      "links": [
-        {
-          "type": "code",
-          "url": "https://github.com/vitordev18/Cursos-Alura"
-        }
-      ]
     }
   ],
   "experience": [
+    {
+      "id": "boreal",
+      "period": {
+        "pt": "desde 2026",
+        "en": "since 2026"
+      },
+      "role": {
+        "pt": "Sócio & Analista de Sistemas",
+        "en": "Partner & Systems Analyst"
+      },
+      "org": {
+        "pt": "Boreal Sistemas · Remoto",
+        "en": "Boreal Sistemas · Remote"
+      },
+      "url": "https://www.boreal-apps.com/",
+      "desc": {
+        "pt": "Sócio e cofundador da Boreal Sistemas, empresa especializada em desenvolvimento de sistemas sob medida e no ecossistema Boreal Hub. Atuo na concepção, arquitetura e desenvolvimento de soluções web voltadas à gestão, fidelização e operação de negócios.",
+        "en": "Partner and co-founder at Boreal Sistemas, a company specializing in custom software development and the Boreal Hub ecosystem. I work on the design, architecture, and development of web solutions for business management, customer loyalty, and operations."
+      }
+    },
     {
       "id": "moni",
       "period": {

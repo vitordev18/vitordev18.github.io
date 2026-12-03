@@ -988,6 +988,63 @@ button {
   font-weight: 600;
 }
 
+.about__venture {
+  display: grid;
+  gap: var(--sp-3);
+  padding: var(--sp-5);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--surface);
+  transition: transform var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .about__venture:hover {
+    transform: translateY(-2px);
+    border-color: var(--border-strong);
+  }
+}
+
+.about__venture-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-2) var(--sp-4);
+}
+
+.about__venture-title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  font-stretch: 108%;
+  letter-spacing: -0.015em;
+  color: var(--text);
+}
+
+.about__venture-eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--accent);
+}
+
+.about__venture-desc {
+  max-width: 68ch;
+  color: var(--text-muted);
+}
+
+.about__venture-desc strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.about__venture-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+  margin-top: var(--sp-1, 0.25rem);
+}
+
 /* Bento de números: valores vêm de stats() (data-stat) e de {age}/{years}. */
 .bento {
   display: grid;
@@ -1195,6 +1252,11 @@ button {
 .commit__desc {
   max-width: 62ch;
   color: var(--text-muted);
+}
+
+.commit__link {
+  justify-self: start;
+  margin-top: var(--sp-1, 0.25rem);
 }
 
 .certs__title {
@@ -1810,6 +1872,10 @@ button {
     gap: var(--sp-5);
   }
 
+  .about__venture {
+    grid-column: 1 / -1;
+  }
+
   .contact {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--sp-5);
@@ -1828,7 +1894,7 @@ button {
 
   .log {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--sp-5);
     margin-left: 0;
     border-left: none;
